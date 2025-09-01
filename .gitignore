@@ -1,0 +1,95 @@
+# Бинарные файлы
+fast-redirect
+fast-redirect.exe
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Временные файлы
+*.tmp
+*.temp
+
+# Сгенерированные файлы
+generated_redirects.go
+large_redirects.txt
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.vim/
+.netrwhist
+
+# OS файлы
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Go файлы
+*.test
+*.out
+*.prof
+go.work
+go.work.sum
+
+# Логи
+logs/
+*.log
+
+# Docker файлы
+.dockerignore
+
+# Конфигурационные файлы с секретами
+.env
+.env.local
+.env.production
+.env.test
+
+# Резервные копии
+*.backup.*
+config.yaml.backup.*
+
+# Тестовые данные
+testdata/
+redirects_test.txt
+
+# Build директории
+build/
+dist/
+bin/
+target/
+
+# Coverage файлы
+coverage.txt
+coverage.html
+*.cover
+
+# Vendor директория (если используется)
+vendor/
+
+# Локальные файлы конфигурации
+local.yaml
+local.json
+
+# Временные файлы для разработки
+.scratch/
+.tmp/
+
+# Node.js (если используется для фронтенда)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Certificates
+*.pem
+*.key
+*.crt

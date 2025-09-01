@@ -1,0 +1,14 @@
+# Пример файла с редиректами
+# Формат: from_url to_url status_code
+# Статус код опционален, по умолчанию 301
+
+/old-page /new-page 301
+/legacy /modern 301
+/redirect-test https://example.com 302
+/old-blog /blog 301
+/contact-us /contact 301
+/about-old /about 301
+/products-old /products 301
+/services-old /services 301
+/faq-old /faq 301
+/support-old /support 301
